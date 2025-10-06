@@ -1,0 +1,155 @@
+/* static/style.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+.container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input {
+    padding: 8px;
+    font-size: 16px;
+    width: 200px;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #9b59b6;  /* Mor renk */
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #8e44ad;  /* Mor hover rengi */
+}
+
+table {
+    width: 100%;
+    margin-top: 30px;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #9b59b6;  /* Mor başlık rengi */
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.navbar {
+    background-color: #f0f0f0; /* Açık gri bir arka plan rengi */
+    padding: 10px; /* İç boşluk */
+    position: fixed; /* Sayfanın üstünde sabit kalmasını sağlar */
+    top: 0; /* En üstte konumlanır */
+    left: 0; /* En solda konumlanır */
+    width: 100%; /* Tam genişlik */
+    z-index: 100; /* Diğer öğelerin üzerinde görünmesini sağlar */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Gölge efekti (isteğe bağlı) */
+}
+
+.navbar ul {
+    list-style: none; /* Madde işaretlerini kaldır */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Yatay olarak sırala */
+    justify-content: center; /* Ortala */
+}
+
+.navbar li {
+    margin: 0 10px; /* Sağa ve sola boşluk */
+}
+
+.navbar a {
+    text-decoration: none; /* Bağlantı alt çizgisini kaldır */
+    color: #333; /* Koyu gri bir renk */
+    padding: 5px 10px; /* İç boşluk */
+    border-radius: 5px; /* Köşeleri yuvarla (isteğe bağlı) */
+}
+
+/* İsteğe bağlı: Bağlantı üzerine gelindiğinde renk değiştir */
+.navbar a:hover {
+    background-color: #ddd; /* Biraz daha koyu gri bir arka plan */
+}
+
+main {
+    padding-top: 60px; /* Navigasyon çubuğunun yüksekliği kadar üst boşluk */
+}
+/* style.css */
+#current-weather {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#current-weather p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+#current-weather p strong {
+    font-weight: bold;
+}
+#geri-don-butonu {
+  position: absolute; /* Mutlak konumlandırma */
+  bottom: 20px; /* Alt kenardan 20 piksel yukarıda */
+  right: 20px; /* Sağ kenardan 20 piksel solda */
+}
+
+button {
+  background-color: purple;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: darkorchid;
+}
